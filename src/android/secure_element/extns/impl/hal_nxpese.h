@@ -1,3 +1,4 @@
+#include <cstdint>
 /******************************************************************************
  *
  *  Copyright (C) 2018 NXP Semiconductors
@@ -17,7 +18,6 @@
  ******************************************************************************/
 #ifndef ANDROID_HARDWARE_HAL_NXPESE_V1_0_H
 #define ANDROID_HARDWARE_HAL_NXPESE_V1_0_H
-
 #define ESE_NXPNFC_HARDWARE_MODULE_ID "ese_nxp.pn54x"
 #define MAX_IOCTL_TRANSCEIVE_CMD_LEN 256
 #define MAX_IOCTL_TRANSCEIVE_RESP_LEN 256

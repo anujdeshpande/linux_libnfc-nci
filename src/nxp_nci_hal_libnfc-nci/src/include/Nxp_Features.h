@@ -19,6 +19,7 @@
 #ifndef NXP_FEATURES_H
 #define NXP_FEATURES_H
 #include <unistd.h>
+#include <cstdint>
 #include <string>
 
 #define FW_MOBILE_MAJOR_NUMBER_PN553 0x01
